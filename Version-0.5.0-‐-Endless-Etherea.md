@@ -1,4 +1,4 @@
-# Current Items in the mod:
+# Items added by 0.5.0:
 - Etherea Tree
 - Ethereal Leaf
 - Ethereal Fruit
