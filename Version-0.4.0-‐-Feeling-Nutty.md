@@ -1,0 +1,69 @@
+# Current Items in the mod:
+- Nutium Ingot
+- Nutium Block
+- Nutium Helmet
+- Nutium Chestplate
+- Nutium Leggings
+- Nutium Boots
+- Nutium Sword
+- Nutium Axe
+- Nutium Pickaxe
+- Nutium Shovel
+- Nutium Hoe
+- Garnished Nut Mix
+- Sweetened Nut Mix
+- Chocolate Nut Mix
+- Honeyed Nut Mix
+- Cinder Flour Nut Mix
+- Melted Cinder Flour Nut Mix
+- Frittelle
+- Bakewell Tart
+- Biscotti
+- Pemmican
+- Chestnut Pie
+- Cashew Pie
+- Walnut Pie
+- Walnut Loaf
+- Malsouka
+- Mince Pie
+- Dumplings
+- Marzipan
+- Praline
+- Chestnut Cake
+- Chestnut Pancake
+- Derby Pie
+- Chocolate Nut Bites
+- Pound Cake Slice
+- Chestnut Cake Slice
+- Slice of Chestnut Pie
+- Slice of Cashew Pie
+- Slice of Walnut Pie
+- Slice of Derby Pie
+- Pound Cake
+- Salted Almond
+- Salted Cashew
+- Salted Chestnut
+- Salted Hazelnut
+- Salted Macadamia
+- Salted Peanut
+- Salted Pecan
+- Salted Pistachio
+- Salted Walnut
+- Honey Roasted Almond
+- Honey Roasted Cashew
+- Honey Roasted Chestnut
+- Honey Roasted Hazelnut
+- Honey Roasted Macadamia
+- Honey Roasted Peanut
+- Honey Roasted Pecan
+- Honey Roasted Pistachio
+- Honey Roasted Walnut
+- Roasted Almond
+- Roasted Cashew
+- Roasted Chestnut
+- Roasted Hazelnut
+- Roasted Macadamia
+- Roasted Peanut
+- Roasted Pecan
+- Roasted Pistachio
+- Roasted Walnut
