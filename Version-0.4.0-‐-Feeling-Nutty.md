@@ -67,3 +67,9 @@
 - Roasted Pecan
 - Roasted Pistachio
 - Roasted Walnut
+- Pancakes
+- Honey Covered Pancakes
+- Chocolate Covered Pancakes
+- Macaron
+- Yam Puffs
+- Traveller's Stew
