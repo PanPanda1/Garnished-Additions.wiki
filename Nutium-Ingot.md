@@ -2,4 +2,4 @@
 #  
 ### Nutium Ingots can be made by Superheated Mixing 2 Netherite Scrap, 4 Gold, and a Melted Cinder Flour Nut Mix, like shown below
 
-![Nutium Ingot Recipe](https://i.imgur.com/drUuRFi.png)
+<img src="https://i.imgur.com/drUuRFi.png" alt="Nutium Ingot Recipe" width="720">
