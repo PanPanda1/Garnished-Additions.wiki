@@ -3,3 +3,5 @@
 ### You can also create Shadow Steel by dropping it into the Void.
 
 ### Shadow Steel can be used to make Shadow Casings
+
+<img src="https://i.imgur.com/fmU02Uc.png" alt="Shadow Steel Recipe" width="720">
