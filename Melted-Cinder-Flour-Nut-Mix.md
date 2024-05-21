@@ -1,0 +1,2 @@
+### The Melted Cinder Flour Nut Mix is food item that can be crafted with all 9 Melted Cinder Flour Nuts from Create: Garnished in a Crafting Table, Mechanical Crafter, or through Automatic Packing.
+<img src="https://i.imgur.com/bms2cCL.png" alt="Melted Cinder Flour Nut Mix Recipe" width="720">
