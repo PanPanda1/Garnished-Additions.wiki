@@ -4,4 +4,4 @@
 
 ### It Can also be created through using a deployer to automatically apply Refined Radiance to any Stripped Log or Wood.
 
-<img src="https://i.imgur.com/2Nf1rcw.png" alt="Radiant Casing Deployer Recipe" width="720">
+<img src="https://i.imgur.com/QNPxJCx.png" alt="Radiant Casing Deployer Recipe" width="720">
