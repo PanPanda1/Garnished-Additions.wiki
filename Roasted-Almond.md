@@ -7,6 +7,6 @@
 
 <img src="https://i.imgur.com/UJYl0fH.png" alt=" Roasted Almond Bulk Smelting Recipe" width="720">
 
-### Campfire Recipe
+<!-- ### Campfire Recipe
 
-<!-- <img src="" alt="Roasted Almond Campfire Recipe" width="720"> -->
+ <img src="" alt="Roasted Almond Campfire Recipe" width="720"> -->
