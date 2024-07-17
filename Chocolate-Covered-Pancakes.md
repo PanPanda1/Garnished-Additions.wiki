@@ -1,0 +1,8 @@
+### Chocolate Covered Pancakes is a food item, added in update 0.4.0. When consumed, it gives 8 hunger, and 6.4 saturation.
+### It can be created by Heated Mix 2x #flour, 2x #eggs, 250mb Milk, 250mb Chocolate
+
+<img src="https://i.imgur.com/GAwfLef.png" width="720">
+
+### It Can also be creared by Spouting 250mb Chocolate onto Pancakes
+
+<img src="https://i.imgur.com/e4RsMgJ.png" width="720">
