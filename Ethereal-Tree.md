@@ -1,0 +1,3 @@
+<img src="https://i.imgur.com/8mQ6hfx.jpeg" alt="Ethereal Tree" width="720">
+
+### The Ethereal Tree can be found in Small End Islands (Forge) and End Midlands (Fabric only, the Growth is generated), and mining them will give you Ethereal Logs, while the leaves decaying will drop both the Ethereal Growth (the sapling), and Ethereal Fruit. Instead of letting the leaves decay, you can right click them with Shears to get an Ethereal Leaf. Below the tree, you'll find Rooted End Stone, which you can use Shears on to return it to regular End Stone, and drop Ethereal Roots. Below is all of the items added via the tree:
