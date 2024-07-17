@@ -1,0 +1,4 @@
+### Pancakes is a food item, added in update 0.4.0. When consumed, it gives 6 hunger, and 4.8 saturation.
+### It can be created by Heated Mix 2x #flour, 2x #eggs, 250mb Milk
+
+<img src="https://i.imgur.com/scX6S2H.png" width="720">
