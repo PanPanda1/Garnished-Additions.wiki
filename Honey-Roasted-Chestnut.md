@@ -10,7 +10,3 @@
 ### Spouting Recipe
 
 <img src="https://i.imgur.com/WKLqTxf.png" alt=" Honey Roasted Chestnut Spouting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Honey Roasted Chestnut Campfire Recipe" width="720"> -->

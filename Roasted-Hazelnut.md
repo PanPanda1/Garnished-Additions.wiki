@@ -6,7 +6,3 @@
 ### Bulk Smelting Recipe
 
 <img src="https://i.imgur.com/la9X6st.png" alt=" Roasted Hazelnut Bulk Smelting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Roasted Hazelnut Campfire Recipe" width="720"> -->

@@ -6,7 +6,3 @@
 ### Bulk Smelting Recipe
 
 <img src="https://i.imgur.com/1RIqZpr.png" alt=" Roasted Pistachio Bulk Smelting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Roasted Pistachio Campfire Recipe" width="720"> -->

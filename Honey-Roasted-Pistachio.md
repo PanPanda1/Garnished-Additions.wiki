@@ -10,7 +10,3 @@
 ### Spouting Recipe
 
 <img src="https://i.imgur.com/ckm9QgX.png" alt=" Honey Roasted Pistachio Spouting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Honey Roasted Pistachio Campfire Recipe" width="720"> -->

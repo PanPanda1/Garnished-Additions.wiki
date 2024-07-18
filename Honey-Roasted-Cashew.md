@@ -10,7 +10,3 @@
 ### Spouting Recipe
 
 <img src="https://i.imgur.com/MkbY3RQ.png" alt=" Honey Roasted Cashew Spouting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Honey Roasted Cashew Campfire Recipe" width="720"> -->

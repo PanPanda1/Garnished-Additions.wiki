@@ -6,7 +6,3 @@
 ### Bulk Smelting Recipe
 
 <img src="https://i.imgur.com/seAbJwK.png" alt=" Roasted Macadamia Bulk Smelting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Roasted Macadamia Campfire Recipe" width="720"> -->

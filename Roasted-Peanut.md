@@ -6,7 +6,3 @@
 ### Bulk Smelting Recipe
 
 <img src="https://i.imgur.com/QrjuSoq.png" alt=" Roasted Peanut Bulk Smelting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Roasted Peanut Campfire Recipe" width="720"> -->

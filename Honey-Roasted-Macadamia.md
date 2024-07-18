@@ -11,6 +11,3 @@
 
 <img src="https://i.imgur.com/WXVp1cC.png" alt=" Honey Roasted Macadamia Spouting Recipe" width="720">
 
-<!-- ### Campfire Recipe
-
- <img src="" alt="Honey Roasted Macadamia Campfire Recipe" width="720"> -->

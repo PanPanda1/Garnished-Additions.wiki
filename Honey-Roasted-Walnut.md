@@ -10,7 +10,3 @@
 ### Spouting Recipe
 
 <img src="https://i.imgur.com/v6babKN.png" alt=" Honey Roasted Walnut Spouting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Honey Roasted Walnut Campfire Recipe" width="720"> -->

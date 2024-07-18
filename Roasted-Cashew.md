@@ -6,7 +6,3 @@
 ### Bulk Smelting Recipe
 
 <img src="https://i.imgur.com/H6eVCyO.png" alt=" Roasted Cashew Bulk Smelting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
-<img src="" alt="Roasted Cashew Campfire Recipe" width="720"> -->

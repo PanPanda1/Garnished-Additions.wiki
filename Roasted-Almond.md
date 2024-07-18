@@ -6,7 +6,3 @@
 ### Bulk Smelting Recipe
 
 <img src="https://i.imgur.com/UJYl0fH.png" alt=" Roasted Almond Bulk Smelting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Roasted Almond Campfire Recipe" width="720"> -->

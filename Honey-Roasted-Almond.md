@@ -10,7 +10,3 @@
 ### Spouting Recipe
 
 <img src="https://i.imgur.com/YAQw4Vv.png" alt=" Honey Roasted Almond Spouting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Honey Roasted Almond Campfire Recipe" width="720"> -->

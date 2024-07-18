@@ -6,7 +6,3 @@
 ### Bulk Smelting Recipe
 
 <img src="https://i.imgur.com/PqyTE1y.png" alt=" Roasted Walnut Bulk Smelting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
-<img src="" alt="Roasted Walnut Campfire Recipe" width="720"> -->

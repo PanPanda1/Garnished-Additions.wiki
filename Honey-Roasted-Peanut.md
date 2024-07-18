@@ -10,7 +10,3 @@
 ### Spouting Recipe
 
 <img src="https://i.imgur.com/fDwnGan.png" alt=" Honey Roasted Peanut Spouting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Honey Roasted Peanut Campfire Recipe" width="720"> -->

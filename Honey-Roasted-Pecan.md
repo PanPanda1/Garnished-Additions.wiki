@@ -11,6 +11,3 @@
 
 <img src="https://i.imgur.com/rWe8VRW.png" alt=" Honey Roasted Pecan Spouting Recipe" width="720">
 
-<!-- ### Campfire Recipe
-
- <img src="" alt="Honey Roasted Pecan Campfire Recipe" width="720"> -->

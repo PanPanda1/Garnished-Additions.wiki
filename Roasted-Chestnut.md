@@ -6,7 +6,3 @@
 ### Bulk Smelting Recipe
 
 <img src="https://i.imgur.com/FXOTiuN.png" alt=" Roasted Chestnut Bulk Smelting Recipe" width="720">
-
-<!-- ### Campfire Recipe
-
- <img src="" alt="Roasted Chestnut Campfire Recipe" width="720"> -->
