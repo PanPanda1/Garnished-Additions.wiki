@@ -3,6 +3,6 @@
 
 <img src="https://i.imgur.com/zQxmRsh.png" width="720">
 
-### It Can also be creared by Spouting 250mb Honey onto Pancakes
+### It Can also be created by Spouting 250mb Honey onto Pancakes
 
 <img src="https://i.imgur.com/k5awo2b.png" width="720">

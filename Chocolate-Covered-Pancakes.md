@@ -3,6 +3,6 @@
 
 <img src="https://i.imgur.com/GAwfLef.png" width="720">
 
-### It Can also be creared by Spouting 250mb Chocolate onto Pancakes
+### It Can also be created by Spouting 250mb Chocolate onto Pancakes
 
 <img src="https://i.imgur.com/e4RsMgJ.png" width="720">
