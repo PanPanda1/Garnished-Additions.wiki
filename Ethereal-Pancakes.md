@@ -1,5 +1,5 @@
 ### Ethereal Pancakes is a food item, added in update 0.5.0. When consumed, it gives 9 hunger, and 8 saturation.
-### It can be created by Heated Mix 2x any flour, 2x any eggs, 250mb Milk, 250mb Ethereal Syrup
+### It can be created by Mixing the following in a Heated Basin: 2x any flour, 2x any eggs, 250mb Milk, 250mb Ethereal Syrup
 
 <img src="https://i.imgur.com/fTJCdVX.png" width="720">
 

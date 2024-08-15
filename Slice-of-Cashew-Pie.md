@@ -1,4 +1,4 @@
 ### Slice of Cashew Pie is a food item, added in update 0.3.0. When consumed, it gives 4 hunger, and 4 saturation.
-### It can be created by Put Cashew Pie Into Crafting Table To Recieve 4 Slices
+### It can be created by putting Cashew Pie Into Crafting Table To Recieve 4 Slices
 
 <img src="https://i.imgur.com/IdIFRVn.png" width="720">
