@@ -11,7 +11,7 @@
     - Obtain your first [Nutium Ingot](https://github.com/PanPanda1/Garnished-Additions/wiki/Nutium-Ingot)
 
 - ### Cover Me In Nuts
-    - (Challenge) Equip yourself with full [0.3.0 All Nutural](https://github.com/PanPanda1/Garnished-Additions/wiki/0.3.0-All-Nutural)
+    - (Challenge) Equip yourself with full [Nutium Armour](https://github.com/PanPanda1/Garnished-Additions/wiki/0.3.0-All-Nutural)
 
 - ### Now This Is A Throwback!
     - Obtain your first [Chromatic Compound](https://github.com/PanPanda1/Garnished-Additions/wiki/Chromatic-Compound)
