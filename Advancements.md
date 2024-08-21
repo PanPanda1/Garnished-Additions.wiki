@@ -2,7 +2,7 @@
 <img src="https://i.imgur.com/mtgwzvw.png" width="720">
 
 - ### Nutception
-    - Make your first [0.4.0 Feeling Nutty](https://github.com/PanPanda1/Garnished-Additions/wiki/0.4.0-Feeling-Nutty)
+    - Make your first [Nut Mix](https://github.com/PanPanda1/Garnished-Additions/wiki/0.4.0-Feeling-Nutty)
 
 - ### A True Super Food
     - Make your first [Melted Cinder Flour Nut Mix](https://github.com/PanPanda1/Garnished-Additions/wiki/Melted-Cinder-Flour-Nut-Mix). That'll pack a punch!
