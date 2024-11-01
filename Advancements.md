@@ -1,5 +1,5 @@
-### There are 7 Advancements in Garnished Additions
-<img src="https://i.imgur.com/mtgwzvw.png" width="720">
+### There are 8 Advancements in Garnished Additions
+<img src="https://i.imgur.com/5Nx4bjn.png" width="720">
 
 - ### Nutception
     - Make your first [Nut Mix](https://github.com/PanPanda1/Garnished-Additions/wiki/0.4.0-Feeling-Nutty)
@@ -21,3 +21,6 @@
 
 - ### The Dark Side
     - Obtain your first [Shadow Steel](https://github.com/PanPanda1/Garnished-Additions/wiki/Shadow-Steel)
+
+- ### Is This A Mistake?
+    - Obtain your first [Unholy Buffet](https://github.com/PanPanda1/Garnished-Additions/wiki/Unholy-Buffet)
